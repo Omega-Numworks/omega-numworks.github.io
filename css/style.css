@@ -1,0 +1,354 @@
+:root {
+  --omega: #c03535;
+  --omega-dark: #a02b2b;
+  --text: #212121;
+  --muted: #757575;
+  --border: #e0e0e0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: #fafafa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  text-align: center;
+}
+
+header img {
+  border-radius: 14px;
+}
+
+h1 {
+  font-family: "Righteous", sans-serif;
+  font-size: 2.2rem;
+  margin: 16px 0 8px;
+}
+
+/* The version or page name next to the logo: body font, smaller. */
+h1 span {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.6em;
+  color: var(--omega);
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+#card {
+  margin-top: 28px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: left;
+}
+
+#status { margin: 0 0 8px; }
+
+#details {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+#progress-wrap { margin: 16px 0 0; }
+
+#progress {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--omega);
+  border-radius: 4px;
+  transition: width 0.2s ease;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+#connect {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+#connect:hover:not(:disabled) { background: #f0f0f0; }
+
+#install-a, #install-b, #install-n0100 {
+  background: var(--omega);
+  color: #fff;
+  white-space: nowrap;
+  font-size: 0.9rem;
+}
+
+#install-a:hover:not(:disabled),
+#install-b:hover:not(:disabled),
+#install-n0100:hover:not(:disabled) { background: var(--omega-dark); }
+
+.error { color: var(--omega); }
+
+noscript p { margin-top: 16px; }
+
+#browser-warning { margin-top: 16px; font-size: 0.9rem; }
+
+a { color: var(--omega); }
+
+/* ---------- Releases page ---------- */
+
+.page-releases main {
+  max-width: 720px;
+  margin-top: 5%;
+}
+
+.page-releases #releases h2 {
+  margin: 40px 0 8px;
+  font-size: 1.4rem;
+}
+
+.release {
+  text-align: left;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 16px;
+}
+
+.release h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.epsilon {
+  margin-left: 8px;
+  font-size: 0.75rem;
+  font-weight: normal;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px 10px;
+  vertical-align: middle;
+}
+
+.release ul {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.release li {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.tag {
+  display: inline-block;
+  min-width: 44px;
+  margin-right: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+.tag.new { background: #e6f4ea; color: #1e7e34; }
+.tag.upd { background: #e7f0fa; color: #2563a8; }
+.tag.chg { background: #fdf0e0; color: #b45309; }
+.tag.fix { background: #fbe9e9; color: var(--omega); }
+
+.release .github {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.release.latest {
+  border-color: var(--omega);
+  margin-top: 28px;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  margin-top: 32px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+footer.legal {
+  margin-top: 16px;
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+/* ---------- Cookie popup ---------- */
+
+#cookie-popup {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  width: min(480px, calc(100vw - 32px));
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+}
+
+#cookie-popup p {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+}
+
+#cookie-popup .actions {
+  margin-top: 0;
+  gap: 10px;
+}
+
+#cookie-refuse {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+#cookie-refuse:hover { background: #f0f0f0; }
+
+#cookie-accept {
+  background: var(--omega);
+  color: #fff;
+}
+
+#cookie-accept:hover { background: var(--omega-dark); }
+
+/* ---------- Model selection ---------- */
+
+#model-select p {
+  margin: 20px 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+button.model {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+button.model:hover:not(:disabled):not(.selected) { background: #f0f0f0; }
+
+button.model.selected {
+  background: var(--omega);
+  border-color: var(--omega);
+  color: #fff;
+}
+
+/* ---------- Policy page ---------- */
+
+.page-policy main {
+  max-width: 720px;
+}
+
+.page-policy #policy {
+  text-align: left;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-top: 28px;
+}
+
+.page-policy #policy h2 {
+  margin: 0 0 12px;
+  font-size: 1.4rem;
+}
+
+.page-policy #policy h3 {
+  margin: 20px 0 8px;
+  font-size: 1.05rem;
+}
+
+.page-policy #policy p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ---------- Simulator page ---------- */
+
+.page-simulator {
+  align-items: stretch;
+}
+
+.page-simulator main {
+  max-width: none;
+  height: 100vh;
+  padding: 16px 24px 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-simulator header img {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+}
+
+.page-simulator h1 {
+  font-size: 1.6rem;
+  margin: 8px 0 4px;
+}
+
+.page-simulator iframe {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #c2c2c2;
+}
+
+.page-simulator footer {
+  margin-top: 16px;
+}

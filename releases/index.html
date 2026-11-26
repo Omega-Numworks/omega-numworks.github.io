@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omega Releases</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="canonical" href="https://getomega.dev/releases/">
+</head>
+<body class="page-releases">
+  <main>
+    <header>
+      <img src="/logo.svg" alt="Omega logo" width="72" height="72">
+      <h1>Omega <span>Releases</span></h1>
+      <p class="subtitle"><a href="/">Install the latest version</a> &middot; <a href="https://guide.getomega.dev" rel="noopener" target="_blank">Help</a></p>
+    </header>
+
+    <article class="release latest">
+      <h3>Omega 2.1 <span class="epsilon">Current</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Installable from the <a href="/">installer</a></li>
+      </ul>
+    </article>
+
+    <section id="releases">
+    <h2>Omega 2.x</h2>
+    <article class="release">
+      <h3>Omega 2.0.6 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Added versionning to the bootloader</li>
+        <li><span class="tag new">NEW</span>Added single-slot flashing</li>
+        <li><span class="tag fix">FIX</span>Enhanced bootloader stability</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.6-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 2.0.5 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Fixed bootloader with Epsilon 20</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.5-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 2.0.4 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Protection against Epsilon 20 Bootloader update</li>
+        <li><span class="tag new">NEW</span>Bootloader menu, allowing to switch slots while in the bootloader</li>
+        <li><span class="tag fix">FIX</span>Fixed exam mode with Epsilon 16/19/20</li>
+        <li><span class="tag fix">FIX</span>Epsilon 16: Userland are now displayed in bootloader menu</li>
+        <li><span class="tag fix">FIX</span>Epsilon 20: Userland is properly displayed with the new memory layout</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.4-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 2.0.3 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Bootloader can now boot Epsilon 19</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.3-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 2.0.2 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Don't boot other slot if a slot is in exam mode</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.2-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 2.0.0 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Bootloader !</li>
+        <li><span class="tag new">NEW</span>For the bootloader, press Reset+4 to boot the DFU stack and see the installed OSes</li>
+        <li><span class="tag new">NEW</span>For the bootloader, press Reset+1 to boot Slot A and Reset+2 to boot Slot B</li>
+        <li><span class="tag new">NEW</span>For the bootloader, save last booted slot in flash</li>
+        <li><span class="tag new">NEW</span>Numworks Workshop compatibility</li>
+        <li><span class="tag chg">CHG</span>Reduced python and external heap from 100k to 99k</li>
+        <li><span class="tag fix">FIX</span>Web simulator builds again</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O2.0.0-E15">GitHub</a>
+    </article>
+    <h2>Omega 1.x</h2>
+    <article class="release">
+      <h3>Omega 1.23.0 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Epsilon updated to Epsilon 15.5.0</li>
+        <li><span class="tag new">NEW</span>Support for wallpapers on N0110</li>
+        <li><span class="tag new">NEW</span>Added a way to get the username in python</li>
+        <li><span class="tag fix">FIX</span>Fixed apps/localization theme palette</li>
+        <li><span class="tag fix">FIX</span>Fix issue with toolboxIonKeys in unit tests</li>
+        <li><span class="tag fix">FIX</span>Fixed the German translations</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.23.0-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.22.1 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Setting username in installer now works</li>
+        <li><span class="tag fix">FIX</span>Atomic: Fixed copying data, exceptions in EC and copper and iron in french translation</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.22.1-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.22.0 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Atomic: the periodic table app has been completely rewritten</li>
+        <li><span class="tag upd">UPD</span>Colors of the periodic table app has been reworked</li>
+        <li><span class="tag new">NEW</span>kmat(x,y,z) function, generates a constant matrix of size x*y containing z</li>
+        <li><span class="tag new">NEW</span>Support of ' for derivatives. Writing f(x)' replaces it with diff(f(x), x, x)</li>
+        <li><span class="tag new">NEW</span>Key list in the ion module's toolbox have been replaced by a key selector</li>
+        <li><span class="tag new">NEW</span>Apps shortcuts, press Shift+7 to go to calculation, Shift+8 to go to RPN, etc</li>
+        <li><span class="tag fix">FIX</span>Rendering issues with external icons</li>
+        <li><span class="tag new">NEW</span>Pressing x10^ key adds ans before it on empty text cells</li>
+        <li><span class="tag new">NEW</span>Added font size choice in kandinsky.draw_string</li>
+        <li><span class="tag fix">FIX</span>Python now works when building with DEBUG=1</li>
+        <li><span class="tag upd">UPD</span>Credits have been updated to include new contributors and new beta testers</li>
+        <li><span class="tag fix">FIX</span>Simulator now transforms CRLF to CR when pasting</li>
+        <li><span class="tag fix">FIX</span>Android JNI Crash is now fixed in the source code</li>
+        <li><span class="tag fix">FIX</span>Fixed simulator argument detection</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.22.0-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.21.0 <span class="epsilon">Epsilon 15</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Epsilon updated to Epsilon 15.3.1!</li>
+        <li><span class="tag new">NEW</span>Real-time clock</li>
+        <li><span class="tag new">NEW</span>Icon for the Windows and macOS simulators</li>
+        <li><span class="tag new">NEW</span>Throw an error when the user is missing apps</li>
+        <li><span class="tag new">NEW</span>100 KB Python heap instead of a 32 KB</li>
+        <li><span class="tag chg">CHG</span>Chrome Popup: change URL from workshop.numworks.com to getomega.dev</li>
+        <li><span class="tag chg">CHG</span>Doxygen with an Omega theme</li>
+        <li><span class="tag chg">CHG</span>Merge omega-themes submodule in the main repository</li>
+        <li><span class="tag chg">CHG</span>Improved Spanish translations</li>
+        <li><span class="tag fix">FIX</span>Fixed append implementation</li>
+        <li><span class="tag fix">FIX</span>homescreen selection with uncompleted row</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.21.0-E15">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.20.3 <span class="epsilon">Epsilon 14</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>Constants based on the CODATA 2018</li>
+        <li><span class="tag chg">CHG</span>Visual keyboard only change state on keydown</li>
+        <li><span class="tag chg">CHG</span>USERNAME to OMEGA_USERNAME</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.20.3-E14">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.20.2 <span class="epsilon">Epsilon 14</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Persistent Simulator storage</li>
+        <li><span class="tag new">NEW</span>Document os</li>
+        <li><span class="tag chg">CHG</span>Clean useless files in os</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.20.2-E14">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.20.1 <span class="epsilon">Epsilon 14</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Python os module (uname, listdir, remove, rename)</li>
+        <li><span class="tag fix">FIX</span>Crash on append on new file</li>
+        <li><span class="tag chg">CHG</span>Color of fractal in mandelbrot.py</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.20.1-E14">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.20.0 <span class="epsilon">Epsilon 14</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated to Epsilon 14.4.1!</li>
+        <li><span class="tag new">NEW</span>Added 67 constants</li>
+        <li><span class="tag new">NEW</span>New units</li>
+        <li><span class="tag new">NEW</span>3DS Simulator</li>
+        <li><span class="tag new">NEW</span>External apps are now displayed on the home screen</li>
+        <li><span class="tag new">NEW</span>Python: open function (and derivatives)</li>
+        <li><span class="tag new">NEW</span>Physics constants are now using the Epsilon units</li>
+        <li><span class="tag new">NEW</span>Added message when the compilation starts</li>
+        <li><span class="tag new">NEW</span>Undef is hidden during symbolic calculation</li>
+        <li><span class="tag new">NEW</span>Display the scripts size</li>
+        <li><span class="tag new">NEW</span>Community themes: Download a community theme with THEME_REPO=git-url and THEME_NAME=theme_name.</li>
+        <li><span class="tag new">NEW</span>Shift + Home is now a shortcut to go to calculation (or the first app)</li>
+        <li><span class="tag new">NEW</span>Support for RGB files without alpha channel.</li>
+        <li><span class="tag new">NEW</span>Add root and log settings</li>
+        <li><span class="tag new">NEW</span>\ shortcut (with ALPHA+x10^x)</li>
+        <li><span class="tag new">NEW</span>@ shortcut (with ALPHA+ANS)</li>
+        <li><span class="tag new">NEW</span>µ shortcut (with SHIFT+7)</li>
+        <li><span class="tag new">NEW</span>Ω shortcut (with SHIFT+9)</li>
+        <li><span class="tag new">NEW</span>Docker!</li>
+        <li><span class="tag new">NEW</span>Web simulator background</li>
+        <li><span class="tag chg">CHG</span>Simulators are renamed (Epsilon -&gt; Omega)</li>
+        <li><span class="tag fix">FIX</span>ALPHA lock+arrow</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.20.0-E14">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.19.2 <span class="epsilon">Epsilon 13</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Update Epsilon(especially 'Fix input(), that did not return the input' and 'mathplotlib')</li>
+        <li><span class="tag fix">FIX</span>Some problems with the Compact Display</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.19.2-E13">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.19.1 <span class="epsilon">Epsilon 13</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Update Epsilon (especially \Fix input(), that did not return the input\ and \Allow interruption of infinite print loops\)</li>
+        <li><span class="tag chg">CHG</span>Free 1776 bytes of heap</li>
+        <li><span class="tag chg">CHG</span>Disable the LED choice</li>
+        <li><span class="tag chg">CHG</span>In the Python app, \alpha+up\ leads to the beginning of the script and \alpha+down\ allows you to jump to the end. Same for \alpha+left\ and \alpha+right\. Before, it was with the \shift\ key, but it's now used to select the text.</li>
+        <li><span class="tag fix">FIX</span>Some problems with the Compact Display</li>
+        <li><span class="tag fix">FIX</span>Some Hungarian translations</li>
+        <li><span class="tag fix">FIX</span>Allow simulator to be loaded with multiple scripts.</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.19.1-E13">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.19.0 <span class="epsilon">Epsilon 13</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Omega Icons!</li>
+        <li><span class="tag new">NEW</span>Hungarian language!</li>
+        <li><span class="tag new">NEW</span>Compact display in the calculation app</li>
+        <li><span class="tag new">NEW</span>In the Python app, there is a new option to duplicate a script</li>
+        <li><span class="tag new">NEW</span>Red, purple and orange color choices for the LED</li>
+        <li><span class="tag new">NEW</span>Url to install apps + infos about External available in the app</li>
+        <li><span class="tag new">NEW</span>In the Python app, shift+up leads to the beginning of the script and shift+down allows you to jump to the end.</li>
+        <li><span class="tag new">NEW</span>RAM usage in the settings</li>
+        <li><span class="tag new">NEW</span>External is removed of n0100 and the web simulator.</li>
+        <li><span class="tag new">NEW</span>Code-side system to check if an app is available in a specific exam mode (NoExaminationLevel, BasicExaminationLevel and StrictExaminationLevel)</li>
+        <li><span class="tag new">NEW</span>Beta testers added in the contributors list</li>
+        <li><span class="tag chg">CHG</span>Removed static buffers</li>
+        <li><span class="tag chg">CHG</span>The exam mode icon is now better positioned.</li>
+        <li><span class="tag fix">FIX</span>With get_keys() 2 keys were inverted (right and up)</li>
+        <li><span class="tag fix">FIX</span>The input field of the RPN app now reflects the style of the calculation app</li>
+        <li><span class="tag fix">FIX</span>Apps dependency in ion</li>
+        <li><span class="tag fix">FIX</span>The sign of *10^</li>
+        <li><span class="tag fix">FIX</span>Remove static buffers</li>
+        <li><span class="tag fix">FIX</span>"Activate exam mode" button stayed highlighted</li>
+        <li><span class="tag fix">FIX</span>The Onboarding logo is now better</li>
+        <li><span class="tag fix">FIX</span>Shift + ÷ displays "%" instead of nothing</li>
+        <li><span class="tag fix">FIX</span>In French, the description of "monotonic function" is fixed</li>
+        <li><span class="tag fix">FIX</span>Some problems with alpha(lock)+backspace</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.19.0-E13">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.5 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Added back red LED color</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.5-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.4 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Crash with e^(i*pi)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.4-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.3 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Shift + "-" no longer writes "\"</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.3-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>All contributors were not shown</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>External is now disabled in NoSym exam mode, to disable KhiCAS.</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.18.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Theming engine with a Dark Theme of Omega 😱 Usage: ´OMEGA_THEME=name_of_the_theme´</li>
+        <li><span class="tag new">NEW</span>MicroPython version is now displayed in the settings</li>
+        <li><span class="tag new">NEW</span>shift + "+/-" increase/decrease the brightness</li>
+        <li><span class="tag new">NEW</span>shift + "(" writes "()"</li>
+        <li><span class="tag new">NEW</span>Exam mode: you can now choose between 3 modes: "standard", "no symbolic" and "Dutch"</li>
+        <li><span class="tag new">NEW</span>Symbolic calculation indicator displayed in the toolbar</li>
+        <li><span class="tag new">NEW</span>Keep backspace operation in alpha lock mode</li>
+        <li><span class="tag new">NEW</span>External app (v2) ; allows you to install GIAC and Nofrendo from https://zardam.github.io/nw-external-apps/</li>
+        <li><span class="tag new">NEW</span>Various improvements to the build system</li>
+        <li><span class="tag new">NEW</span>The contributors usernames (@...) are now displayed</li>
+        <li><span class="tag new">NEW</span>Doxygen added (to document the source code)</li>
+        <li><span class="tag new">NEW</span>Some labels are fixed in the settings. They were too long</li>
+        <li><span class="tag chg">CHG</span>Convert symbol_controller into preferences_controller</li>
+        <li><span class="tag chg">CHG</span>Reorganized storage</li>
+        <li><span class="tag fix">FIX</span>Colors of the exam mode logo are fixed</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.18.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.17.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Fixed colors of the exam mode popup</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.17.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.17.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Fixed an issue with the multiplication symbol</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.17.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.17.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>The palette is now larger to allow very customizable themes</li>
+        <li><span class="tag new">NEW</span>Omega Light theme (installed by default)</li>
+        <li><span class="tag chg">CHG</span>More user-friendly settings for the multiplication sign</li>
+        <li><span class="tag fix">FIX</span>RPN app</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.17.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.16.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Math options &gt; Result format crash</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.16.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.16.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Hardware test shortcut position in the settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.16.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.16.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Add the ability to change the multiplication sign</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.16.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.6 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>Reordered settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.6-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.5 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated Epsilon</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.5-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.4 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated Epsilon</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.4-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.3 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Atom</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.3-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Make binpack target work, changed logo</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated Atom</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.15.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>You can now compile the simulator</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.15.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.14.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>Massive refactor of settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.14.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.10 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Workshop crash</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.10-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.9 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>3 new constants (physics)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.9-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.8 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated Atom</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.8-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.7 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Multiplication symbols in toolbox</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.7-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.6 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Spaces in username</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.6-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.5 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>Remove username row if N/A</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.5-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.4 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Add username in the settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.4-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.3 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Add command-line arguments support</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.3-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Module time in toolbox</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Accessibility translations</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.13.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Accessibility settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.13.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.12.3 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Update contributors</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.12.3-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.12.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Warnings during compilation</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.12.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.12.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>get_keys() on Python!</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.12.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.12.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>A periodic table app</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.12.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.11.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Physics constants</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.11.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.10.4 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Child display in settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.10.4-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.10.3 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>32 KB Python heap instead of a 16 KB</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.10.3-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.10.2 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Contributors duplication (code side)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.10.2-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.10.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated contributors</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.10.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.10.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>RPN app</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.10.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.9.1 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>Chemical constants duplication (code side)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.9.1-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.9.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Updated to Epsilon 12</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.9.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.8.2 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag fix">FIX</span>German translations</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.8.2-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.8.1 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag upd">UPD</span>Update contributors</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.8.1-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.8.0 <span class="epsilon">Epsilon 12</span></h3>
+      <ul>
+        <li><span class="tag chg">CHG</span>Lava OS becomes Omega!</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.8.0-E12">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.7.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Lava OS Contributors in settings</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.7.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.6.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Lava OS version tag (public/dev) in settings &gt; about</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.6.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.5.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Settings to change the led color in the settings (white/green/blue/yellow)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.5.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.4.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Chemistry constants sorted by atomic number or in alphabetical order (120 molar masses!)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.4.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.3.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Increase Brightness steps (from 5 to 16)</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.3.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.2.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>'Lava OS' instead of 'APPLICATIONS' at the top of the home screen</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.2.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.1.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Blue Led in exam mode. Now, teachers can know when a student uses LavaOS</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.1.0-E11">GitHub</a>
+    </article>
+    <article class="release">
+      <h3>Omega 1.0.0 <span class="epsilon">Epsilon 11</span></h3>
+      <ul>
+        <li><span class="tag new">NEW</span>Symbolic Calculation</li>
+        <li><span class="tag new">NEW</span>Lava OS version in settings &gt; about</li>
+      </ul>
+      <a class="github" href="https://github.com/Omega-Numworks/Omega/releases/tag/O1.0.0-E11">GitHub</a>
+    </article>
+
+    </section>
+
+    <footer>
+      <a href="https://github.com/Omega-Numworks/Omega" rel="noopener" target="_blank">GitHub</a>
+      &middot;
+      <a href="https://discord.gg/X2TWhh9" rel="noopener" target="_blank">Discord</a>
+      &middot;
+      <a href="/policy/">Legal notice</a>
+    </footer>
+
+    <footer class="legal">
+      NumWorks is a registered trademark of NumWorks SAS, 24 Rue Godot de Mauroy, 75009 Paris, France.<br>
+      Nintendo and Nintendo 3DS are registered trademarks of Nintendo of America Inc, 4600 150th Ave NE, Redmond, WA 98052, USA.<br>
+      Omega is not affiliated with Numworks, Phi or Nintendo.
+    </footer>
+  </main>
+
+  <script src="/js/cookies.js"></script>
+</body>
+</html>

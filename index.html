@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omega 2.1 Installer</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Righteous&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="canonical" href="https://getomega.dev/">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="/logo.svg" alt="Omega logo" width="72" height="72">
+      <h1>Omega <span>2.1</span></h1>
+      <p class="subtitle">Installer for NumWorks calculators</p>
+      <nav class="subtitle"><a href="/simulator/">Simulator</a> &middot; <a href="/releases/">Releases</a> &middot; <a href="https://guide.getomega.dev" rel="noopener" target="_blank">Help</a></nav>
+    </header>
+
+    <section id="card">
+      <p id="status">Connect your NumWorks calculator using a USB cable, then press Connect.</p>
+      <p id="details"></p>
+      <div id="progress-wrap" hidden>
+        <div id="progress"><div id="progress-bar"></div></div>
+      </div>
+      <div class="actions">
+        <button id="connect">Connect</button>
+      </div>
+      <div id="model-select" hidden>
+        <p id="model-prompt">Select your calculator model (written at the back of the calculator):</p>
+        <div class="actions" id="model-buttons">
+          <button id="model-0110" class="model">N0110</button>
+          <button id="model-0115" class="model">N0115</button>
+          <button id="model-0120" class="model">N0120</button>
+        </div>
+      </div>
+      <div class="actions" id="slot-buttons" hidden>
+        <button id="install-a" disabled>Install slot A</button>
+        <button id="install-b" disabled>Install slot B</button>
+      </div>
+    </section>
+
+    <noscript><p class="error">This installer requires JavaScript.</p></noscript>
+    <p id="browser-warning" class="error" hidden>
+      WebUSB is not supported by this browser. Use Chrome, Edge or Opera over HTTPS.
+    </p>
+
+    <footer>
+      <a href="https://github.com/Omega-Numworks/Omega" rel="noopener" target="_blank">GitHub</a>
+      &middot;
+      <a href="https://discord.gg/X2TWhh9" rel="noopener" target="_blank">Discord</a>
+      &middot;
+      <a href="/policy/">Legal notice</a>
+    </footer>
+
+    <footer class="legal">
+      NumWorks is a registered trademark of NumWorks SAS, 24 Rue Godot de Mauroy, 75009 Paris, France.<br>
+      Nintendo and Nintendo 3DS are registered trademarks of Nintendo of America Inc, 4600 150th Ave NE, Redmond, WA 98052, USA.<br>
+      Omega is not affiliated with Numworks, Phi or Nintendo.
+    </footer>
+  </main>
+
+  <script src="/vendor/numworks.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/cookies.js"></script>
+</body>
+</html>
