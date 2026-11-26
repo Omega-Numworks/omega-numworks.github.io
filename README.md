@@ -14,10 +14,10 @@ python3 -m http.server 8080
 then open http://localhost:8080 in Chrome, Edge or Opera. WebUSB requires
 HTTPS (or localhost). Firefox and Safari are not supported.
 
-Plug in the calculator, press **Connect**, then **Install slot A** or
-**Install slot B** (on an N0110, Omega is flashed to the chosen slot and the
-bootloader is updated; on an N0100 a single **Install Omega 2.1** button is
-shown). The installer:
+Plug in the calculator, press **Connect**, pick your model (N0110 or
+N0115, pre-selected when the calculator is detected), then **Install slot
+A** or **Install slot B**: Omega is flashed to the chosen slot and the
+bootloader is updated. The installer:
 
 1. connects to the calculator over WebUSB (via
    [upsilon.js](https://github.com/Yaya-Cout/upsilon.js)),
@@ -28,18 +28,23 @@ shown). The installer:
 
 ## Binaries
 
-Drop the Omega 2.1 binaries into the `bins/` folder:
+The `bins/` folder ships the files from the Omega
+[O2.1.0-E15 release](https://github.com/Omega-Numworks/Omega/releases/tag/O2.1.0-E15)
+as-is (GitHub release assets send no CORS headers, so the installer cannot
+fetch them from GitHub directly and the files are served with the site):
 
-| File                        | Target                                                                         |
-| --------------------------- | ------------------------------------------------------------------------------ |
-| `bins/n0100.bin`            | N0100: single image, internal flash (0x08000000)                               |
-| `bins/n0110-slot.bin`       | N0110: Omega image, external flash, slot A (0x90000000) or slot B (0x90400000) |
-| `bins/n0110-bootloader.bin` | N0110: bootloader, internal flash (0x08000000)                                 |
-|                             |                                                                                |
-|                             |                                                                                |
+| File                       | Target                                                                          |
+| -------------------------- | ------------------------------------------------------------------------------- |
+| `bins/epsilon.A.n0110.bin` | N0110: Omega image, external flash, slot A (0x90000000)                          |
+| `bins/epsilon.B.n0110.bin` | N0110: Omega image, external flash, slot B (0x90400000)                          |
+| `bins/bootloader.n0110.bin`| N0110: bootloader, internal flash (0x08000000)                                    |
+| `bins/epsilon.A.n0115.bin` | N0115: Omega image, external flash, slot A (0x90000000)                          |
+| `bins/epsilon.B.n0115.bin` | N0115: Omega image, external flash, slot B (0x90400000)                          |
+| `bins/bootloader.n0115.bin`| N0115: bootloader, internal flash (0x08000000)                                   |
 
-The file names and addresses are configured at the top of `js/app.js`
-(`BINS`).
+Each slot has its own image (`epsilon.A` / `epsilon.B`); the file names and
+addresses are configured at the top of `js/app.js` (`BINS`). The N0120 is
+not supported by this release.
 
 On an N0110 with a write-protected internal flash (Epsilon 16+), only the
 slot image is flashed and the existing bootloader is kept.
@@ -60,7 +65,7 @@ slot image is flashed and the existing bootloader is kept.
 ├── favicon.ico         Omega favicon (from getomega.dev)
 ├── sitemap.xml         Sitemap for getomega.dev
 ├── robots.txt          Robots rules + sitemap location
-└── bins/               Omega 2.1 binaries (to be added)
+└── bins/               Omega 2.1 binaries (from the O2.1.0-E15 release)
 ```
 
 ## URLs

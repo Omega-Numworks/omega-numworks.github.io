@@ -3,16 +3,27 @@
 /*
  * Omega 2.1 installer.
  *
- * Binaries to install. Place the files in the bins/ folder (see README.md).
- * For each model, the OS image is flashed to the external flash (slot A or
- * B) and the bootloader to the internal flash.
- * The model is picked with the buttons on the page (pre-selected when the
- * calculator is detected).
+ * Binaries to install, taken from the O2.1.0-E15 release
+ * (https://github.com/Omega-Numworks/Omega/releases/tag/O2.1.0-E15).
+ * The release files are vendored in the bins/ folder and served with the
+ * site: GitHub release assets send no CORS headers, so they cannot be
+ * fetched from the browser directly.
+ * For each model, the slot image is flashed to the external flash (slot A
+ * or B, each slot has its own image) and the bootloader to the internal
+ * flash. The model is picked with the buttons on the page (pre-selected
+ * when the calculator is detected).
  */
 const BINS = {
-  "0110": { slot: "bins/n0110-slot.bin", bootloader: "bins/n0110-bootloader.bin" },
-  "0115": { slot: "bins/n0115-slot.bin", bootloader: "bins/n0115-bootloader.bin" },
-  "0120": { slot: "bins/n0120-slot.bin", bootloader: "bins/n0120-bootloader.bin" }
+  "0110": {
+    slotA: "bins/epsilon.A.n0110.bin",
+    slotB: "bins/epsilon.B.n0110.bin",
+    bootloader: "bins/bootloader.n0110.bin"
+  },
+  "0115": {
+    slotA: "bins/epsilon.A.n0115.bin",
+    slotB: "bins/epsilon.B.n0115.bin",
+    bootloader: "bins/bootloader.n0115.bin"
+  }
 };
 
 const ADDRESS_INTERNAL = 0x08000000;
@@ -27,8 +38,7 @@ const connectBtn = document.getElementById("connect");
 const modelSection = document.getElementById("model-select");
 const modelButtons = {
   "0110": document.getElementById("model-0110"),
-  "0115": document.getElementById("model-0115"),
-  "0120": document.getElementById("model-0120")
+  "0115": document.getElementById("model-0115")
 };
 const slotButtons = document.getElementById("slot-buttons");
 const installABtn = document.getElementById("install-a");
@@ -157,7 +167,7 @@ function resetButtonsAfterError() {
 async function fetchBin(url) {
   const response = await fetch(url);
   if (!response.ok) {
-    throw new Error("Binary not found: " + url + " (place the Omega 2.1 binaries in the bins/ folder)");
+    throw new Error("Binary not found: " + url + " (the bins/ folder is shipped with the site)");
   }
   return response.arrayBuffer();
 }
@@ -212,9 +222,9 @@ async function install(slot) {
       /* Protection is not always present. */
     }
 
-    // 3. Flash the Omega 2.1 binaries: the slot first, then the bootloader.
+    // 3. Flash the Omega 2.1 binaries: the slot image first, then the bootloader.
     const slotAddress = slot === "B" ? ADDRESS_SLOT_B : ADDRESS_SLOT_A;
-    await flash(slotAddress, await fetchBin(config.slot));
+    await flash(slotAddress, await fetchBin(slot === "B" ? config.slotB : config.slotA));
     if (internalAvailable && config.bootloader) {
       await flash(ADDRESS_INTERNAL, await fetchBin(config.bootloader));
     }
