@@ -49,6 +49,8 @@ const progressBar = document.getElementById("progress-bar");
 let state = "idle"; // idle | connected | installing
 let storageBackup = null;
 let selectedModel = null;
+let detectedOmegaVersion = "N/A";
+let detectedEpsilonVersion = "N/A";
 
 /* ---------- UI helpers ---------- */
 
@@ -74,6 +76,8 @@ function resetUI() {
   state = "idle";
   storageBackup = null;
   selectedModel = null;
+  detectedOmegaVersion = "N/A";
+  detectedEpsilonVersion = "N/A";
   setStatus("Connect your NumWorks calculator using a USB cable, then press Connect.");
   setDetails("");
   showProgress(false);
@@ -126,7 +130,11 @@ async function describeDevice(model, internalAvailable) {
   try {
     const info = await calculator.getPlatformInfo();
     if (info && info.magik !== false) {
+      if (info.version) {
+        detectedEpsilonVersion = info.version.trim();
+      }
       if (info.omega && info.omega.installed && info.omega.version) {
+        detectedOmegaVersion = info.omega.version;
         text += " | Omega " + info.omega.version;
       } else if (info.upsilon && info.upsilon.installed) {
         text += " | Upsilon";
@@ -164,6 +172,21 @@ function resetButtonsAfterError() {
 
 /* ---------- Installation ---------- */
 
+function trackInstall(slot) {
+  try {
+    if (typeof firebase === "undefined" || !firebase.analytics) return;
+    firebase.analytics().logEvent("omega_install", {
+      model: "N" + selectedModel,
+      omega_version: detectedOmegaVersion,
+      epsilon_version: detectedEpsilonVersion,
+      lang: navigator.language || "",
+      slot: slot,
+    });
+  } catch (e) {
+    /* Ignore: the install continues without tracking. */
+  }
+}
+
 async function fetchBin(url) {
   const response = await fetch(url);
   if (!response.ok) {
@@ -185,6 +208,8 @@ async function install(slot) {
     calculator.device.settings.name.includes("0x08000000/04*016Kg");
   const config = BINS[model];
   if (!config) return;
+
+  trackInstall(slot);
 
   const target = slot ? "slot " + slot : "Omega 2.1";
   state = "installing";
